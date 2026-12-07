@@ -14,7 +14,7 @@ The deeper bet: with CXL, log ordering in shared memory replaces consensus. No R
 
 ## What's built
 
-The core engine (Phases 1-3 from the plan):
+The core engine 
 
 - `fence-core` — MemoryBackend trait, layout, CRC32C, `clwb`/`sfence` primitives
 - `fence-runtime` — append, read, trim, recover, per-host metrics
